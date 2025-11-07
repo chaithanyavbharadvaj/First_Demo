@@ -1,0 +1,10 @@
+#.venv and build artifacts
+.venv/
+.venv311/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyd
+*.dll
+*.so
+
